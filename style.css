@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Oi&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oi", serif;
+}
+
+h1 {
+    background-color: black;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+    font-size: 3rem;
+}
+
+#toggle_btn {
+    display: none;
+}
+
+nav label {
+    display: flex;
+    cursor: pointer;
+    font-size: 3.0rem;
+    position: absolute;
+    top: 0;
+    left: 20px;
+    color: aliceblue;
+}
+
+nav ul {
+    position: relative;
+    background-color: darkgreys;
+    display: flex;
+    flex-direction: column;
+    left: -100%;
+}
